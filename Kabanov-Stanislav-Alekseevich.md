@@ -67,6 +67,7 @@ graph TB
     User --> UC5
     User --> UC6
     User --> UC7
+```mermaid
 
 ### 2.1 Диаграмма деятельности: «Войти в систему»
 
@@ -80,6 +81,7 @@ graph TD
     Retry -- Да --> Input
     Retry -- Нет --> End([Конец])
     Success --> End
+```mermaid
 
 ### 2.1 Диаграмма деятельности: «Войти в систему»
 
